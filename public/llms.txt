@@ -1,0 +1,12 @@
+# OneEntry
+
+> OneEntry is a privacy-first, browser-local web application that captures invoice information once, verifies product rows and hardware serial numbers through a mandatory human-in-the-loop gate, maps fields to destination software schemas, and exports Excel-safe CSV files.
+
+## Core Workflow
+- [OneEntry Application](https://github.com/Harini-Chandra/One_Entry): Upload PDF/JPG/PNG or sample computer invoices, extract fields locally (pdf.js text layer + Tesseract.js OCR fallback), verify serial numbers and totals, map destination headers with ML-assisted schema matching, and export safe CSV.
+
+## Documentation
+- [README](https://github.com/Harini-Chandra/One_Entry/blob/main/README.md): Architecture, quick start, features, and real measured ML metrics.
+- [Competitive Analysis](https://github.com/Harini-Chandra/One_Entry/blob/main/docs/COMPETITOR_ANALYSIS.md): Market comparison and differentiation strategy.
+- [ML Pipeline & Colab Notebook](https://github.com/Harini-Chandra/One_Entry/blob/main/ml/README.md): Reproducible dataset cleaning, LinearSVC field classification, Rahm & Bernstein schema matching, OCR post-correction, and free Google Colab T4 GPU LayoutLMv3 fine-tuning notebook.
+- [Post-Project Roadmap](https://github.com/Harini-Chandra/One_Entry/blob/main/docs/SUGGESTIONS_AND_ROADMAP.md): Next-phase recommendations and validation plan.

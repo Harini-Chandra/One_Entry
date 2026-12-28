@@ -25,15 +25,17 @@ export function StepperHeader({
         <button
           type="button"
           onClick={onGoHome}
-          className="flex items-center gap-2.5 rounded-lg py-1 pr-2 text-left transition hover:bg-white/10"
-          aria-label="Go to OneEntry Dashboard"
+          className="flex min-h-11 items-center gap-2.5 rounded-lg py-1 pr-2 text-left transition hover:bg-white/10"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white text-sm font-bold text-brand-700 shadow-xs">
+          <span
+            aria-hidden="true"
+            className="flex h-8 w-8 items-center justify-center rounded-lg bg-white text-sm font-bold text-brand-700 shadow-xs"
+          >
             OE
           </span>
           <span className="flex flex-col leading-tight">
             <span className="text-lg font-bold tracking-tight">OneEntry</span>
-            <span className="hidden text-[11px] font-medium text-blue-100 sm:block">
+            <span aria-hidden="true" className="hidden text-[11px] font-medium text-blue-100 sm:block">
               Enter once, verify, reuse
             </span>
           </span>
@@ -51,7 +53,7 @@ export function StepperHeader({
           <button
             type="button"
             onClick={onOpenHistory}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-white/25 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-white/20 sm:text-sm"
+            className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-white/25 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-white/20 sm:text-sm"
           >
             <IconHistory className="h-4 w-4" />
             <span>History</span>
@@ -80,7 +82,7 @@ export function StepperHeader({
                     disabled={!canJump}
                     onClick={() => canJump && onNavigate(step.id)}
                     aria-current={isCurrent ? 'step' : undefined}
-                    className={`flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold transition sm:px-3 ${
+                    className={`flex min-h-9 items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold transition sm:px-3.5 ${
                       isCurrent
                         ? 'bg-white text-brand-700 shadow-xs'
                         : isDone

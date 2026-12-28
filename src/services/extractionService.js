@@ -24,14 +24,23 @@ export function parseInvoiceText(rawText, { fileName = '', mode = 'ocr', wordCon
     text.match(/\b(INV[-/]\d{3,10})\b/i);
   const number = invMatch ? invMatch[1].trim() : '';
 
-  // Date normalization -> YYYY-MM-DD
+  // Date normalization -> YYYY-MM-DD (valid calendar range check)
   let date = new Date().toISOString().slice(0, 10);
+  const validIso = (y, m, d) => {
+    const yy = Number(y);
+    const mm = Number(m);
+    const dd = Number(d);
+    if (yy < 2000 || yy > 2100 || mm < 1 || mm > 12 || dd < 1 || dd > 31) return null;
+    const probe = new Date(Date.UTC(yy, mm - 1, dd));
+    if (probe.getUTCFullYear() !== yy || probe.getUTCMonth() + 1 !== mm || probe.getUTCDate() !== dd) return null;
+    return `${y}-${String(mm).padStart(2, '0')}-${String(dd).padStart(2, '0')}`;
+  };
   const isoMatch = text.match(/\b(\d{4})[-/](\d{1,2})[-/](\d{1,2})\b/);
   const dmyMatch = text.match(/\b(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})\b/);
-  if (isoMatch) {
-    date = `${isoMatch[1]}-${isoMatch[2].padStart(2, '0')}-${isoMatch[3].padStart(2, '0')}`;
-  } else if (dmyMatch) {
-    date = `${dmyMatch[3]}-${dmyMatch[2].padStart(2, '0')}-${dmyMatch[1].padStart(2, '0')}`;
+  if (isoMatch && validIso(isoMatch[1], isoMatch[2], isoMatch[3])) {
+    date = validIso(isoMatch[1], isoMatch[2], isoMatch[3]);
+  } else if (dmyMatch && validIso(dmyMatch[3], dmyMatch[2], dmyMatch[1])) {
+    date = validIso(dmyMatch[3], dmyMatch[2], dmyMatch[1]);
   }
 
   // Supplier (first non-header line or explicit label)

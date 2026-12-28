@@ -211,7 +211,7 @@ export class Invoice {
 }
 
 export class FieldMapping {
-  constructor(destination = 'inventory', fields = null, explodeSerials = true) {
+  constructor(destination = 'inventory', fields = null, explodeSerials = null) {
     const preset = DESTINATIONS.find((d) => d.id === destination) || DESTINATIONS[0];
     this.destination = preset.id;
     this.destinationName = preset.name;

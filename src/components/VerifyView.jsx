@@ -37,6 +37,8 @@ export function VerifyView({ invoice, previewUrl, history, onChangeInvoice, onCo
   const [scanFeedback, setScanFeedback] = useState(null); // { tone, text }
   const [showPreview, setShowPreview] = useState(true);
   const [zoom, setZoom] = useState(1);
+  // Preserves trailing commas/newlines while the user is actively typing serial numbers
+  const [serialDrafts, setSerialDrafts] = useState({});
 
   const validation = useMemo(() => validateInvoice(invoice, history), [invoice, history]);
 
@@ -73,12 +75,22 @@ export function VerifyView({ invoice, previewUrl, history, onChangeInvoice, onCo
   };
 
   const removeRow = (rowId) => {
+    setSerialDrafts((prev) => {
+      const next = { ...prev };
+      delete next[rowId];
+      return next;
+    });
     const nextRows = invoice.rows.filter((r) => r.id !== rowId);
     onChangeInvoice(new Invoice({ ...invoice.toJSON(), rows: nextRows, verified: false }));
   };
 
   const handleAutoFixSerials = (row) => {
     const fixed = row.serials.map((s) => suggestSerialCorrection(s));
+    setSerialDrafts((prev) => {
+      const next = { ...prev };
+      delete next[row.id];
+      return next;
+    });
     updateRow(row.id, { serials: fixed });
   };
 
@@ -151,7 +163,7 @@ export function VerifyView({ invoice, previewUrl, history, onChangeInvoice, onCo
         <button
           type="button"
           onClick={() => setShowPreview((v) => !v)}
-          className="hidden rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 lg:inline-flex"
+          className="hidden min-h-9 items-center rounded-lg border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 lg:inline-flex"
         >
           {showPreview ? 'Hide invoice preview' : 'Show invoice preview'}
         </button>
@@ -197,7 +209,7 @@ export function VerifyView({ invoice, previewUrl, history, onChangeInvoice, onCo
       <div className={`grid gap-6 ${showPreview && previewUrl ? 'lg:grid-cols-12' : ''}`}>
         {/* Split-screen source preview */}
         {showPreview && previewUrl && (
-          <aside className="lg:col-span-4">
+          <aside className="lg:col-span-3">
             <div className="sticky top-28 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs">
               <div className="flex items-center justify-between border-b border-slate-100 pb-2.5">
                 <h2 className="truncate text-xs font-bold uppercase tracking-wide text-slate-500">
@@ -208,7 +220,7 @@ export function VerifyView({ invoice, previewUrl, history, onChangeInvoice, onCo
                     type="button"
                     aria-label="Zoom out preview"
                     onClick={() => setZoom((z) => Math.max(0.75, Number((z - 0.25).toFixed(2))))}
-                    className="rounded border border-slate-200 px-2 py-0.5 text-xs font-bold text-slate-600 hover:bg-slate-50"
+                    className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-slate-200 text-sm font-bold text-slate-600 hover:bg-slate-50"
                   >
                     −
                   </button>
@@ -219,7 +231,7 @@ export function VerifyView({ invoice, previewUrl, history, onChangeInvoice, onCo
                     type="button"
                     aria-label="Zoom in preview"
                     onClick={() => setZoom((z) => Math.min(2, Number((z + 0.25).toFixed(2))))}
-                    className="rounded border border-slate-200 px-2 py-0.5 text-xs font-bold text-slate-600 hover:bg-slate-50"
+                    className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-slate-200 text-slate-600 hover:bg-slate-50"
                   >
                     <IconZoomIn className="h-3.5 w-3.5" />
                   </button>
@@ -487,15 +499,24 @@ export function VerifyView({ invoice, previewUrl, history, onChangeInvoice, onCo
                           <textarea
                             rows={2}
                             aria-label="Serial numbers"
-                            value={row.serials.join(', ')}
-                            onChange={(e) =>
+                            value={serialDrafts[row.id] ?? row.serials.join(', ')}
+                            onChange={(e) => {
+                              const raw = e.target.value;
+                              setSerialDrafts((prev) => ({ ...prev, [row.id]: raw }));
                               updateRow(row.id, {
-                                serials: e.target.value
+                                serials: raw
                                   .split(/[\n,;]+/)
                                   .map((s) => s.trim())
                                   .filter(Boolean),
-                              })
-                            }
+                              });
+                            }}
+                            onBlur={() => {
+                              setSerialDrafts((prev) => {
+                                const next = { ...prev };
+                                delete next[row.id];
+                                return next;
+                              });
+                            }}
                             placeholder="SN001, SN002"
                             spellCheck="false"
                             className={`w-full rounded-md border bg-white px-2.5 py-1.5 font-mono text-xs text-slate-900 ${
@@ -520,7 +541,7 @@ export function VerifyView({ invoice, previewUrl, history, onChangeInvoice, onCo
                               <button
                                 type="button"
                                 onClick={() => handleAutoFixSerials(row)}
-                                className="inline-flex items-center gap-1 rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-semibold text-amber-900 hover:bg-amber-200"
+                                className="inline-flex min-h-7 items-center gap-1 rounded bg-amber-100 px-2 py-0.5 text-[10px] font-semibold text-amber-900 hover:bg-amber-200"
                                 title="Replace common OCR lookalike letters in numeric suffix (O→0, I→1, S→5, B→8)"
                               >
                                 <IconSparkles className="h-3 w-3" />
@@ -553,7 +574,7 @@ export function VerifyView({ invoice, previewUrl, history, onChangeInvoice, onCo
                             type="button"
                             aria-label={`Remove ${row.name || 'row'}`}
                             onClick={() => removeRow(row.id)}
-                            className="rounded-md p-1.5 text-slate-400 hover:bg-red-50 hover:text-red-600"
+                            className="inline-flex h-9 w-9 items-center justify-center rounded-md text-slate-400 hover:bg-red-50 hover:text-red-600"
                           >
                             <IconTrash className="h-4 w-4" />
                           </button>
