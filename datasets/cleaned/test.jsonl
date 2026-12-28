@@ -1,0 +1,893 @@
+{"text": "72.000", "label": "PRICE", "source": "cord_v2"}
+{"text": "13 MAY 2018 18:26", "label": "DATE", "source": "sroie_2019"}
+{"text": "HP All-in-One Computer 22” Full-HD Display Intel 2.90GHz 4GB 1TB HD Win10 - TEAL", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "LOT F1-01, 6, JALAN 8/27A,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "GST ID: 0016 6993 5104", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "5087.20", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "INV # 63717845", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "Smith, Jennings and Daugherty", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "Bill Ref: TP-00176", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "S/N: AS-1YRK8326", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Book: The Lee-Enfield by Ian Skennerton- Signed Edition", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Serial No. LG-TJXJ6807", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "SN WD-RVAM4868", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Anderson Inc", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "TOTAL", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "14/MAY/2017 02:56:39", "label": "DATE", "source": "sroie_2019"}
+{"text": "PR-C8D14457", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "DATE: 24/08/2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "Tax Invoice # 17811597", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "Lumiere Large Multicolored Orange Short Dress NWT", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "VAT/Tax: 106.17", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "NO.49, JALAN DINAR G U3/G,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Serial No. RM-YVFC9732", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "255.00", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "Sabun Beras", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "DEBIT BCA 334,000", "label": "OTHER", "source": "cord_v2"}
+{"text": "GRANDTOTAL 40.000", "label": "TOTAL", "source": "cord_v2"}
+{"text": "BIZDATE: 22/04/2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "DD: 09/10/2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "70.30", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Wood, Simmons and Schwartz", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "NO.29M, JALAN DINAR G U3/G, SEKSYEN U3,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "SN DR-R85X6527", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "CASHIER : CASHIER3", "label": "OTHER", "source": "sroie_2019"}
+{"text": "TOTAL (INCL GST)", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "77029419", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "GST REG: 001658445824", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Serial No. EP-5BDF4530", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "DATE: 12/02/2018", "label": "DATE", "source": "sroie_2019"}
+{"text": "TOTAL 40,000", "label": "TOTAL", "source": "cord_v2"}
+{"text": "Invoice No: 72005605", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "47301 PETALING JAYA", "label": "OTHER", "source": "sroie_2019"}
+{"text": "9 ea", "label": "QTY", "source": "oneentry_computer"}
+{"text": "33.86", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "DL-9HL25521", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "@17,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "5.77", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "3M 201+ Masking Tape TAN 48mm x 55m 24 rolls/case", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Model: KGD416", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "Tax Invoice # 346793", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "VAT/Tax: 10.97", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "SN LM-F8MD2584", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Watson-White", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "INV # 60456703", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "INV-2025-0110", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "NO.17,JALAN PERMAS 1/7,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "17-06-18 12:56 SH01 ZJ42", "label": "DATE", "source": "sroie_2019"}
+{"text": "B & BEST RESTAURANT", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "SOTO MEDAN+NASI", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "4 Units", "label": "QTY", "source": "oneentry_computer"}
+{"text": "Date: April 6, 2022", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "SAUSAGE BREAD", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "MEI LET RESTAURANT", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "11 Units", "label": "QTY", "source": "oneentry_computer"}
+{"text": "VAT/Tax: 4767.23", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "XXL Crispy Chicken", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "VAT/Tax: 1321.00", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "LOT LG 315, 1-UTAMA SHOPPING CENTRE,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "GST NO: 002013487104", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Schultz, Lopez and Smith", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "GST REG : 000384098304", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Total Due: 4264.00", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "BILL-2026231", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": ": 04/12/17 5:06 PM", "label": "DATE", "source": "sroie_2019"}
+{"text": "07/01/18 14:41", "label": "DATE", "source": "sroie_2019"}
+{"text": "344.00", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "CASH 91000", "label": "OTHER", "source": "cord_v2"}
+{"text": "SN AP-LJDN3316", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "S/N: SM-6AZN2818", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "TAX INV GST/2025/0141", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "Adult Girl Version Hermione Granger Cosplay Costume Gryffindor Kid size In Stock", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "KOHLER INTERNATIONAL LTD.", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "58000 KUALA LUMPUR.", "label": "OTHER", "source": "sroie_2019"}
+{"text": "RM39.00", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Total Due: 0.00", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "Selmash Lux Home Alcohol Distiller Kit for wine brewing, 15 20 30 l", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "30,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "Total 111,000", "label": "TOTAL", "source": "cord_v2"}
+{"text": "Cox, Collins and Fisher", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "Issue Date: 04/26/2012", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Turner-Johnson", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "***THANK YOU***", "label": "OTHER", "source": "sroie_2019"}
+{"text": "LM-2EN39664", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Serial No. PR-RWVU7853", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "20.87", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "AYM GR JUN NJAN", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "Soft Sheepskin Mat Faux Fur Rug Small Shaggy Non Slip Floor Carpet White Gray", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "270.00", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Serial No. AS-P2QP1607", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "19,500", "label": "PRICE", "source": "cord_v2"}
+{"text": "22-11-17", "label": "DATE", "source": "sroie_2019"}
+{"text": "INV-2026-0195", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "RTV-737 Neutral Cure CLEAR 12 cartridges/case", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Johnson-Smith", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "GHEE HIANG", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "DL-9KMT8322", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "x6", "label": "QTY", "source": "oneentry_computer"}
+{"text": "DATE: 20/03/2018", "label": "DATE", "source": "sroie_2019"}
+{"text": "(EXCLUDED GST) SUB TOTAL (RM) :", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Bill No. 140", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "7.30", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "8.000", "label": "PRICE", "source": "cord_v2"}
+{"text": "63295937", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "Total Due: 1025.61", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "TAMAN P.RAMLEE SETAPAK", "label": "OTHER", "source": "sroie_2019"}
+{"text": "12.63", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "NO.37-1, PLAZA DANAU DESA 2,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "5.90SR", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Issue Date: 24/10/2020", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "GRAND TOTAL 51.300", "label": "TOTAL", "source": "cord_v2"}
+{"text": "TAX INV INV-2025-0108", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "NO.15,JLN TSJ2,TMN SUBANG JASA,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "23, JIN BURUNG JENTAYU, TMN BUKIT", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Cyanoacrylate/case", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Thompson, Morgan and Branch", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "WD-QECP2678", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "WD NY BLACK & OFF WHITE DRESS SIZE 8 Button Front", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Invoice No: GST/2025/0325", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "GST REF NO : 001694261248", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "CASHIER: SOFYA", "label": "OTHER", "source": "sroie_2019"}
+{"text": "TOTAL QTY : 8", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "5.99", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "GST REG NO.:001506648064", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "DATE: 05/09/2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "TP-2PFH1731", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Gaming PC Desktop Computer RGB Intel i7 GTX 1650, 16GB RAM, 2TB HDD, 240GB SSD", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "FC Winger HC", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "DD: 27/07/2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "GST ID : 000349356032", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "************4116 (VISA)", "label": "OTHER", "source": "sroie_2019"}
+{"text": "22 LRG PERUSAHAAN 4", "label": "OTHER", "source": "sroie_2019"}
+{"text": "THANK YOU FOR VISITING DOMINO'S.", "label": "OTHER", "source": "sroie_2019"}
+{"text": "89.99", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "PAYMENT (CASH) :", "label": "OTHER", "source": "sroie_2019"}
+{"text": "UPERATOR TRAINEE CASHIER", "label": "OTHER", "source": "sroie_2019"}
+{"text": "KACANG MERAH", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "46.50", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "18.000", "label": "PRICE", "source": "cord_v2"}
+{"text": "35.97", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "CHANGE DUE :", "label": "OTHER", "source": "sroie_2019"}
+{"text": "OFF JALAN LAPANGAN TERBANG SUBANG", "label": "OTHER", "source": "sroie_2019"}
+{"text": "INV # 66700610", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "CASH 100.000", "label": "OTHER", "source": "cord_v2"}
+{"text": "HP-ZXJR3414", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "17/05/17", "label": "DATE", "source": "sroie_2019"}
+{"text": "M4-A-8, JALAN PANDAH INDAH 4/1A,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Qty: 4", "label": "QTY", "source": "invoice_ocr_json"}
+{"text": "S/N: HP-7NDK7332", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Vintage Crystal Red Wine Glasses NOS West Germany 1983 6 10 ounce elegant stems", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Lemon", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "36,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "47100 PUCHONG, SELANGOR", "label": "OTHER", "source": "sroie_2019"}
+{"text": "INV-2025-0119", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "Serial No. HP-AU7P8793", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "TOTAL PAYABLE:", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "SN AS-11R76295", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "SN AP-8PBG7112", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "899.99", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "SN KC-34MR1136", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "S/N: DR-ZZF98909", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "09/07/2019", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Ferguson-Graham", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "43300 SERI KEMBANGAN, SELANGOR", "label": "OTHER", "source": "sroie_2019"}
+{"text": "19 PCS", "label": "QTY", "source": "oneentry_computer"}
+{"text": "RECEIVED CASH", "label": "OTHER", "source": "sroie_2019"}
+{"text": "GST REG.: 000555819008", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "SR:INCLUSIVE OF GST @6%", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "TOTAL SALES AMOUNT", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "44910862", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "12.500", "label": "PRICE", "source": "cord_v2"}
+{"text": ":-KAKE UDON", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "Invoice No: TP-00192", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "GST NO : 002108047360", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "DIAMOND SQUARE,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "PRINTED ON: 29-03-2018 20:38:07", "label": "DATE", "source": "sroie_2019"}
+{"text": "Model: SM980P1T", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "6.85", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "100%", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "65.70", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "DATE : 27/10/2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "INV-2026-0326", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "10\" Cuphead Game Soft Plush Doll Cuphead Mugman Mecup Brocup kids Gift US Stock", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "(GST REG. NO : 002055098368)", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Yilong 5'x7' Handknotted Silk Carpet Home Interior Classic Luxury Area Rug 1047", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Debit 91,000", "label": "OTHER", "source": "cord_v2"}
+{"text": "1 Units", "label": "QTY", "source": "oneentry_computer"}
+{"text": "Chicken Baked Rice", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "TP-9BP21807", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "BATANG KALI, SELANGOR", "label": "OTHER", "source": "sroie_2019"}
+{"text": "RESTORAN DE COFFEE O", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "OLD TOWN KOPITIAM SDN BHD", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "Part No. APCBX600", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "Serial No. PR-RU468405", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "INV-2026-0228", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "42.32", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "NIB Waterford Seahorse Crystal Wine Bottle Stopper with Tag Ireland", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "SKU SRV-MIG", "label": "MODEL", "source": "oneentry_computer"}
+{"text": ": 13/04/2018 2:53 PM", "label": "DATE", "source": "sroie_2019"}
+{"text": "Total: 25,000", "label": "TOTAL", "source": "cord_v2"}
+{"text": "Total Due: 201.24", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "238.00", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "67.85", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "TOTAL(MYR)", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "VAT/Tax: 27.13", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "Invoice No: 55954287", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "RM 11.25", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Total Due: 183.26", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "Bill No. 51686132", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "VAT/Tax: 17.60", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "SN AP-7LVV7375", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "MR.D.I.Y(M)SDN BHD", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "70,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "13,500", "label": "PRICE", "source": "cord_v2"}
+{"text": "150,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "SN DR-8RZN8155", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "TAX INVOICE NO : 138652", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "15356", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "VAT/Tax: 360.14", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "7.40", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Morphy Chess Masterpieces By Reinfeld HB Chess Book", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Tax Invoice # 21628539", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "VAT/Tax: 8686.98", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "Total Due: 7106.00", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "New Nintendo 2DS XL Console Black/Turquoise w/ Mario Kart 7 Preinstalled -JA1141", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Serial No. AS-BYQT7900", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "*2", "label": "QTY", "source": "cord_v2"}
+{"text": "Bill Ref: INV-2026-0150", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "Qty 1", "label": "QTY", "source": "oneentry_computer"}
+{"text": "Serial No. LG-D0SM3100", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Dominguez, Lee and Simpson", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "42.50", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "23,500", "label": "PRICE", "source": "cord_v2"}
+{"text": "43200 SELANGOR.", "label": "OTHER", "source": "sroie_2019"}
+{"text": "(TA) KWETIAW SEAFOOD SIRAM", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "1001-Choco Bun", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "NEW ORIENTAL CHK RICE", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "CASHIER:FT10060", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Gojek French Fries", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "106-107, LEVEL 1 THE MINES MALL SERDANG", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Sate Padang", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "VAT/Tax: 987.75", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "Tax Invoice # 65123866", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "Earl Scruggs and the 5-String Banjo: Revised and Enhanced Edition (Paperback or", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": ": 11/06/2018 3:38:36 PM", "label": "DATE", "source": "sroie_2019"}
+{"text": "65.50", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Dell T1700 Precision Workstation Computer | Quad Xeon 32GB 1TB SSD Win 10 Pro", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "14-02-2018", "label": "DATE", "source": "sroie_2019"}
+{"text": "SN DR-XNMK4698", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "PAJAK 0% 0", "label": "TAX_GST", "source": "cord_v2"}
+{"text": "51,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "34.00", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Invoice Date: 12/14/2015", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "TOTAL SALES INCL, GST @ 6%", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "246.00", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "SKU DLX1560", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "QTY 6", "label": "QTY", "source": "oneentry_computer"}
+{"text": "VAT/Tax: 1191.95", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "SN KG-YAUP1274", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Pier 1 Multi-color Cordial Liqueur Wine Glasses Set of 4", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Serial No. LN-6VGW9214", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "172,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "GST/2025/0258", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "RM20.80 S", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Padilla, Ellis and Collins", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "80.00", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "Rate: 5084.86", "label": "PRICE", "source": "oneentry_computer"}
+{"text": "TAX INV TP-00271", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "Total Due: 1040.00", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "15/07/2017 12:07", "label": "DATE", "source": "sroie_2019"}
+{"text": "55.10", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "KIMPAL INDS.PARK B . CAVES", "label": "OTHER", "source": "sroie_2019"}
+{"text": "CHANGED 26.000", "label": "OTHER", "source": "cord_v2"}
+{"text": "Samabal SP", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "Serial No. AP-92NP4281", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "AP-TECF8361", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "TAX INVOICE NO.: 0714/0601/00601", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "DATE: 29/10/2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "INV # 52060328", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "THANK YOU. PLEASE COME AGAIN !!", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Model: LG24MP60", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "Bill No. 45632", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "CREAMY MARINARA SALMON", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "Change: 71.000", "label": "OTHER", "source": "cord_v2"}
+{"text": ": 21-04-2018 20:40:32", "label": "DATE", "source": "sroie_2019"}
+{"text": "Quantity: 24", "label": "QTY", "source": "oneentry_computer"}
+{"text": "SN DL-NFYJ9783", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Tax (10.0%) Rp 5.400", "label": "TAX_GST", "source": "cord_v2"}
+{"text": "Cafe Latte", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "7 NOS", "label": "QTY", "source": "oneentry_computer"}
+{"text": "Bill No. 13507183", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "Fila Shoes Sneakers Kids size 11 Red black Gray", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "14 MAR 2018 18:40", "label": "DATE", "source": "sroie_2019"}
+{"text": "36,500", "label": "PRICE", "source": "cord_v2"}
+{"text": "EIGHT OUNCE", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "CHANGE 4,500", "label": "OTHER", "source": "cord_v2"}
+{"text": "TOTAL AMT INCL. GST @ 6 % :", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "6 ea", "label": "QTY", "source": "oneentry_computer"}
+{"text": "Pecel Komplit + Nasi", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "EL KEUN HWANGTAE", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "149.98", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "Invoice No: 31007296", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "CASH 30.000", "label": "OTHER", "source": "cord_v2"}
+{"text": "Lopez-Nguyen", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "1317 TRILLIUM S6 BESI", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Tax Invoice # 83613779", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN", "label": "OTHER", "source": "sroie_2019"}
+{"text": "SUBANG PERDANA, 40150 SHAH ALAM", "label": "OTHER", "source": "sroie_2019"}
+{"text": "6 NOS", "label": "QTY", "source": "oneentry_computer"}
+{"text": "6'x3' Marvelous Marble Living Room Table Top Inlay Scagliola Inlay Decor H602C", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "GST REG. NO : 000313901056", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "SN KG-W5ET2483", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "SKU KGD416", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "CHANGED 2,000", "label": "OTHER", "source": "cord_v2"}
+{"text": "Invoice No: TP-00319", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "11.63", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "LN-92UQ8401", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "DM-16P99129", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "VAT/Tax: 67.34", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "Dated 12/25/2012", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "SN PR-CXN33621", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "GRAND TOTAL 145,900", "label": "TOTAL", "source": "cord_v2"}
+{"text": "Duran-Cole", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "Cheese Croquette", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "GST REG NO: 000460664832", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Quantity: 22", "label": "QTY", "source": "oneentry_computer"}
+{"text": "Malone PLC", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "82.80", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "EP-R1VT7461", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "40150 SELANGOR", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Mantau - 3 pcs", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "MAY 30, 2021", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "x17", "label": "QTY", "source": "oneentry_computer"}
+{"text": "102.00", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Mcpherson, Stark and Rodriguez", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "1023.75", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "INV # 82017885", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "TOTAL(EXCLUDING GST):", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "DATE: 04/12/2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "VAT/Tax: 26.87", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "Date: JUL 10, 2023", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "-73.30", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "68456767", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "WD-0GXJ9004", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Total Due: 471.35", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "VAT/Tax: 7.00", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "Bill No. 42485588", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "NO 18, 20, 22, JALAN BUNGA TANJONG 2/16,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Guerra PLC", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "WD-383K5712", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "4976", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "2 Units", "label": "QTY", "source": "oneentry_computer"}
+{"text": "14.22", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "JALAN TEMENGGUNG 23/9", "label": "OTHER", "source": "sroie_2019"}
+{"text": "DATE: 30/08/2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "4.99", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "109.99", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "93.00", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "SN KC-5LFJ5588", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Top Banana", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "TOTAL EXCL.OF GST", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "AMT PALD EXCL. GST :RM 73.87", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "9,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "Part No. TPLAX53", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "A-09-10 PRIMA AVENUE", "label": "OTHER", "source": "sroie_2019"}
+{"text": "U SEOL", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "20 ea", "label": "QTY", "source": "oneentry_computer"}
+{"text": "VAT/Tax: 7374.29", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "3pcs Faux Fur Seat Pads 30cm Round Cushions Fleece Floor Carpets Decorative", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "CHANGE AMT", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Tax Invoice # 12207661", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "25-01-16 11:59 SH01 ZJ08", "label": "DATE", "source": "sroie_2019"}
+{"text": "Tax Invoice # 17887323", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "Pepenero Pastel", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "2.000", "label": "PRICE", "source": "cord_v2"}
+{"text": "75,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "SN WD-JEGW2234", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "19/10/2018 20:49:59 #01", "label": "DATE", "source": "sroie_2019"}
+{"text": "620,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "NO.50 , JALAN PBS 14/11 ,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "BHPETROL PERMAS JAYA 2", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "QTY 12", "label": "QTY", "source": "oneentry_computer"}
+{"text": "24 PCS", "label": "QTY", "source": "oneentry_computer"}
+{"text": "Chef Pattern Kitchen Floor Rugs Carpet Blanket Area Mats Home Supply 40x60cm", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Bill No. 52335893", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "SN LK-XWDX3526", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "TOTAL GST(L)", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "TOTAL SALES (INCLUSIVE GST) RM", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "TOTAL INCL ,GST@6%", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Serial No. LK-HUKX5550", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "17-04-16 14:02 SH01 B019", "label": "DATE", "source": "sroie_2019"}
+{"text": "Invoice No: 18393770", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "Invoice No: 63279232", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "6500", "label": "PRICE", "source": "cord_v2"}
+{"text": "SKCA HARDWARE & TIMBER SDN. BHD.", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "WD-014E2767", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "BLUS WANITA", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "Dated 2023-01-26", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "CASH SALE", "label": "OTHER", "source": "sroie_2019"}
+{"text": "INV # 32762320", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "43300 SERI KEMBANGAN,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "LK-PL119724", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "SUNGAI BULOH SEKSYEN U3 SHAH ALAM,40150", "label": "OTHER", "source": "sroie_2019"}
+{"text": "BENS INDEPENDENT GROCER SDN. BHD", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "Bill Ref: TP-00259", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "ROUND D TOTAL (RM):", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "BANDAR BARU PERMAS JAYA, 81750 MASAI, JOHOR", "label": "OTHER", "source": "sroie_2019"}
+{"text": "VAT/Tax: 64.17", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "SKU-EX-9941A", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "GST @6% INCLUDED IN TOTAL", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Date: 11/13/2012", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Z=GST @0%:", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Rs. 16,135.44", "label": "PRICE", "source": "oneentry_computer"}
+{"text": "Bill No. 61782695", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "1181-TMN SRI SINAR", "label": "OTHER", "source": "sroie_2019"}
+{"text": "SN RM-LGHV5026", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "TOTAL 22,000", "label": "TOTAL", "source": "cord_v2"}
+{"text": "Landry-Knapp", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "Total Due: 607.15", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "x3", "label": "QTY", "source": "oneentry_computer"}
+{"text": "24 MAR 2018 18:23", "label": "DATE", "source": "sroie_2019"}
+{"text": "Ash Chick Sambal Matah", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "INV-2025-0223", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "Total Due: 5138.35", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "Lindsey Inc", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "11.88", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "Nike Air Max 95 (GS) Athletic Sneakers Platinum Grade-School Boys Size 6.5 NEW!", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "COOKIE DOH SAUCES", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "Hill-Walker", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "CRBX500", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "07/04/2018-18:11:05", "label": "DATE", "source": "sroie_2019"}
+{"text": "PB1 10% 1,500", "label": "TAX_GST", "source": "cord_v2"}
+{"text": "SN PR-TRSF9055", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "SN SM-W86W9270", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Unit Price 3690.61", "label": "PRICE", "source": "oneentry_computer"}
+{"text": "Fish n Chips", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "CASH INV NO.: 7019F712", "label": "OTHER", "source": "sroie_2019"}
+{"text": "08/04/2018 03:09:12 PM", "label": "DATE", "source": "sroie_2019"}
+{"text": "-Rp 34,363", "label": "PRICE", "source": "cord_v2"}
+{"text": "Invoice Date: 12/29/2012", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "VAT/Tax: 5121.69", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "Dated 04/09/2016", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Total Due: 193.02", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "Total Due: 4.36", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "Rate: 1198.10", "label": "PRICE", "source": "oneentry_computer"}
+{"text": "Rp 35.000", "label": "PRICE", "source": "cord_v2"}
+{"text": "VAT/Tax: 4206.67", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "Total Due: 732.34", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "Quantity: 15", "label": "QTY", "source": "oneentry_computer"}
+{"text": "46000 PETALING JAYA, SELANGOR.", "label": "OTHER", "source": "sroie_2019"}
+{"text": ": 21-03-2018 16:08:24", "label": "DATE", "source": "sroie_2019"}
+{"text": "THE MARCO POLO KITCH", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "WATSONS", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "Mccormick, Sparks and Walsh", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "TLJ CROQUETTE", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "25 PCS", "label": "QTY", "source": "oneentry_computer"}
+{"text": "30 Inches Marble Patio Table Top Malachite Stone Inlaid Coffee Table Home Decor", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "VAT/Tax: 148.00", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "JLN BESAR KEPONG", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Padilla, Mccarthy and Gonzales", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "5 ea", "label": "QTY", "source": "oneentry_computer"}
+{"text": "SN KG-S97K4638", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "29-10-2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "30/03/2018", "label": "DATE", "source": "sroie_2019"}
+{"text": "DATE : 07/11/2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "RM-B51A7841", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "63,636", "label": "PRICE", "source": "cord_v2"}
+{"text": "Hotplate Tahu", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "10.75", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "CASH INV NO.: 7805F712", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Total Due: 280.72", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "Date: March 3 2020", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Invoice No: 87323283", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "TOTAL SAVING:", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Bill Ref: BILL-2025321", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "SONY Playstation2 Console SCPH-39000 \" Aqua Color \" / TESTED 11179", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "54,455", "label": "PRICE", "source": "cord_v2"}
+{"text": "LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3", "label": "OTHER", "source": "sroie_2019"}
+{"text": "CASH 56.000", "label": "OTHER", "source": "cord_v2"}
+{"text": "Cash Tendered: 50.000", "label": "OTHER", "source": "cord_v2"}
+{"text": "SN PR-JY022211", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "30000", "label": "PRICE", "source": "cord_v2"}
+{"text": "FINAL TOTAL", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "12\" Marble Side Coffee Table Top Multi Stone Floral Inlay Occasional Decor W260", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Date: 03/23/2012", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Teh Es", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "Rs. 1,614.86", "label": "PRICE", "source": "oneentry_computer"}
+{"text": "21 Units", "label": "QTY", "source": "oneentry_computer"}
+{"text": "SDN BHD", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "Tax Invoice # 84752922", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "SN DL-GCG15249", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Wang-Tran", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "Tahu Ikan Oma Giok", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "Tax Invoice # 44897195", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "18 000", "label": "PRICE", "source": "cord_v2"}
+{"text": "23-04-2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "32.81", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "National Geographic Bird Watcher s Bible - A Complete Treasury", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "DATE :11/04/18", "label": "DATE", "source": "sroie_2019"}
+{"text": "Hernandez-Wilson", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "Bill Ref: TP-00196", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "Total Due: 323.11", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "39.87", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Nintendo 64 N64 Game Console System + Controller Cords WORKING", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "SUB-TOTAL", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Serial No. LK-8DD25687", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "VAT/Tax: 0.85", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "DOMINO'S PIZZA PERMAS JAYA", "label": "OTHER", "source": "sroie_2019"}
+{"text": "DATE: 05/02/2018", "label": "DATE", "source": "sroie_2019"}
+{"text": "*Plastik kcl", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "M-Caramel Black Tea", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "(GST ID NO: 000377700352)", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Serial No. TP-Y43W3717", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "VAT/Tax: 12.00", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "76596", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "53200. KUALA LUMPUR.", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Pajak Resto (10%) 750", "label": "TAX_GST", "source": "cord_v2"}
+{"text": "JALAN 109F, TAMAN DANAU DESA,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "VAT/Tax: 77.19", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "GST 6% (6)", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "INV-2025-0252", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "Extra Jelly Lychee", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "Serial No. AP-35CF3320", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "5,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "119.99", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "ENTERPRISE (SETIA", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "Serial No. TP-K7W21153", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "17/04/2018", "label": "DATE", "source": "sroie_2019"}
+{"text": "GST ID : 001389649920", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Vasquez, Wright and Harrison", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "Total Due: 57.16", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "114.98", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "Atkinson-Woods", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "Pb 1 18,900", "label": "TAX_GST", "source": "cord_v2"}
+{"text": "280,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "S/N: WD-HUPN9850", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "GST ID: 000429166592", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "4.47", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "S/N: KC-WS7M3957", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "30-06-2018 09:09:49", "label": "DATE", "source": "sroie_2019"}
+{"text": "VAT/Tax: 4241.90", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "Dated 05/16/2020", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Issue Date: 04/11/2014", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Date: March 19, 2020", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "x19", "label": "QTY", "source": "oneentry_computer"}
+{"text": "4.20", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Hammond PLC", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "Rs. 8,041.29", "label": "PRICE", "source": "oneentry_computer"}
+{"text": "CHANGE: 0", "label": "OTHER", "source": "cord_v2"}
+{"text": "FAX:03- 55423213", "label": "OTHER", "source": "sroie_2019"}
+{"text": "TOTAL SALES INCLUSIVE 6% GST (3)", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "TAX INV INV-2025-0212", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "TOTAL GST (0%):", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "14.85", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "PB1 26,160", "label": "TAX_GST", "source": "cord_v2"}
+{"text": "9.50", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Invoice No: 92605642", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "P/N: 920-007121", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "TOTAL AMOUNT DUE", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Horizon Workstation Hub", "label": "SUPPLIER", "source": "oneentry_computer"}
+{"text": "PREMIO STATIONERY SDN BHD", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "S/N: DR-67K22749", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "20/10/2016", "label": "DATE", "source": "sroie_2019"}
+{"text": "QTY 13", "label": "QTY", "source": "oneentry_computer"}
+{"text": "Serial No. KC-9UKG2468", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "OPERATOR TRAINEE CASHIER", "label": "OTHER", "source": "sroie_2019"}
+{"text": "TAX INV GST/2025/0279", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "SELANGOR DARUL EHSAN, MALAYSIA", "label": "OTHER", "source": "sroie_2019"}
+{"text": "03-05-18", "label": "DATE", "source": "sroie_2019"}
+{"text": "22.99", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "Vertex Systems India", "label": "SUPPLIER", "source": "oneentry_computer"}
+{"text": "Lee-Brown", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "KITSUNE UDON (KIDS)", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "Date: 05/26/2021", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "TAHU GORENG", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "(MR DIY TESCO TERBAU)", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Rate: 14036.04", "label": "PRICE", "source": "oneentry_computer"}
+{"text": "REDBEAN BREAD", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "145", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "TOTAL AMOUNT: $8.90", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Brown, York and Irwin", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "Invoice No: 42931586", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "INV # 57562041", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "LN-QLYW4271", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "48.15", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "3M MPG12 Masking Paper 12\"x60yds General Purpose - 12/case", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Issue Date: 05/12/2016", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "9.95", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": ": 29/03/2018 20:19:07", "label": "DATE", "source": "sroie_2019"}
+{"text": "25.45", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "AMT PAID INCL. GST : RM78.30", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Invoice No: INV-2026-0230", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "Duke, Levy and Arnold", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "x20", "label": "QTY", "source": "oneentry_computer"}
+{"text": "Invoice No: INV-2025-0163", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "INV # 11203483", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "TOTAL SALES RM", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "25-04-18 16:46 SH01 ZJ86", "label": "DATE", "source": "sroie_2019"}
+{"text": "Anderson-Bryant", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "583 Plating Tape 1.5\"x 72yds 12 rolls/case | HALF ROLL LENGTH", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "3D Bottomless Hole Optical Illusion Area Rug Carpet Sofa Door Mats Non-slip Home", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Wagner-Johnson", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "JTJFOODS SDN BHD", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "CASHIER:FW1254", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Invoice Date: 10/15/2016", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "CASHIER:ADMIN", "label": "OTHER", "source": "sroie_2019"}
+{"text": "K7 1217", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "DR-VKEZ7594", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "78984257", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "Serial No. A5-PY1OS9GI", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "700.00", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "RM 30.90", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "VAT/Tax: 1431.53", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "SKU LGMK275", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "13.78", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Rp.56.000", "label": "PRICE", "source": "cord_v2"}
+{"text": "GST ID NO: 001600892928", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Allen, Gibbs and Holmes", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "PB1: 1,773", "label": "TAX_GST", "source": "cord_v2"}
+{"text": "NO. 17-G, JALAN SETIA INDAH", "label": "OTHER", "source": "sroie_2019"}
+{"text": "KAWASAN PERINDUSTRIAN BALAKONG,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "CASHIER : POS1N", "label": "OTHER", "source": "sroie_2019"}
+{"text": "07 MAY 2018 18:21", "label": "DATE", "source": "sroie_2019"}
+{"text": "VAT/Tax: 19.49", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "47,500", "label": "PRICE", "source": "cord_v2"}
+{"text": "TOTAL 45,500", "label": "TOTAL", "source": "cord_v2"}
+{"text": "PB1 (10%) 10,091", "label": "TAX_GST", "source": "cord_v2"}
+{"text": "TAX INV TP-00285", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "RM 26.10", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "165,460", "label": "PRICE", "source": "cord_v2"}
+{"text": "S/N: PR-PS563697", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "FUYI MINI MARKET", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "Austin-Mcmillan", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "575.99", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "22.60", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Serial No. CR-6HJD7658", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Ramos-Gomez", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "LEMONADE 16OZ", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "843.65", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "909", "label": "PRICE", "source": "cord_v2"}
+{"text": "S/N: DR-WB664532", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Rs. 1,650.55", "label": "PRICE", "source": "oneentry_computer"}
+{"text": "INV # 131", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "LN-EFU34348", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Pajak Rest. 10% 17.950", "label": "TAX_GST", "source": "cord_v2"}
+{"text": "2.50S", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "446.25", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "1200.00", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "Tax Invoice # 67457914", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "103.99", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "25.00 SR", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "39.80", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Issue Date: 05/10/2015", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "NO 14& 16 JALAN PERMAS 4/3 BANDAR BARU PERMAS JAY", "label": "OTHER", "source": "sroie_2019"}
+{"text": "50.45", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "28-04-2018", "label": "DATE", "source": "sroie_2019"}
+{"text": "KEDAI UHAT DAN RUNCIT CHONG HWA", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "Total Due: 7464.00", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "GOODS SOLD ARE NOT RETURNABLE, THANK YOU.", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Tax Invoice # 65744802", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "TOTAL SALES INCLUSIVE GST :", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Bill No. 50222999", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "Total Due: 374.00", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "Part No. WDSN580", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "Customer Paid Cash: Rp 100000.00", "label": "OTHER", "source": "cord_v2"}
+{"text": "Serial No. NV-H4GM7790", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "12/07/2015", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "VAT/Tax: 126.80", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "Part No. ASB1502", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "x11", "label": "QTY", "source": "oneentry_computer"}
+{"text": "VAT/Tax: 42.85", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "Total Due: 52439.51", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "47400 PETALING JAYA.", "label": "OTHER", "source": "sroie_2019"}
+{"text": "20.000", "label": "PRICE", "source": "cord_v2"}
+{"text": "**REPLACED BY 14285**", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Total Due: 2387.00", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "Campbell PLC", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "Bill Ref: TP-00306", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "K STATIONERY & OFFICE SUPPLIES", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "RESTAURANT SIN DU", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "TOTAL INCL. GST:RM", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "20 PPI O/C Foam 7/8\"x7/8\"x76\" +/- .063” tolerance", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Model: TPLAX53", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "PETALING, 57000 KUALA LUMPUR.", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Serial No. DL-BGVY3BS9", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "09-04-2018", "label": "DATE", "source": "sroie_2019"}
+{"text": "GERBANG ALAF RESTAURANTS SDN BHD", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "TAMAN MALURI", "label": "OTHER", "source": "sroie_2019"}
+{"text": "94.95", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "Bill No. 25844703", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "DATE: 15/06/2018", "label": "DATE", "source": "sroie_2019"}
+{"text": "WITHIN 3 DAYS WITH ORIGINAL TAX INVOICE", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "S/N: TP-ZG5P3144", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "@120,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "Date: 04/01/2016", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "S/N: AP-L6UB1475", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "May, Jones and Diaz", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "PIZZA TOAST", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "GST REG : 001658445824", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "22-06-2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "CHOCOLATE ECLAIR", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "VAT/Tax: 4.62", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "TAX INV GST/2025/0170", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "36.30", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "CHARGE TA", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "05/19/2017", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Issue Date: 05/13/2021", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Choco Cheese", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "2226.00", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "58.86", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "TOTAL SAVING: 0.00", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "CASH 29,500", "label": "OTHER", "source": "cord_v2"}
+{"text": "Total Due: 10559.00", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "ORIGINAL BREWED TEA", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "3M 203 GP Masking Tape 24mm x 55m 36 rolls/case", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "PB1: 1,727", "label": "TAX_GST", "source": "cord_v2"}
+{"text": "PLASTIK KECIL", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "DD: 24/10/2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "ORD #18 -REG #19- 21/03/2018", "label": "DATE", "source": "sroie_2019"}
+{"text": "65.95", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "Invoice Date: 02/23/2017", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Permabond 200 Cyanoacrylate 1-oz 10 bottles/case", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "KC-R8MZ2315", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Mccormick, Hendricks and Powers", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "S/N: DM-70WK8798", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Tax Invoice # 35893514", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "17.000", "label": "PRICE", "source": "cord_v2"}
+{"text": "13.59", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "SUB-TOTAL (GST)", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Issue Date: 05/22/2021", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "HERO DISTRIBUTION SDN BHD", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "S/N: KG-XVY27825", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "PAKET BER4 UP3", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "SN LN-WLJ75569", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "cashew nuts chkn", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "DATE : 20/09/2017", "label": "DATE", "source": "sroie_2019"}
+{"text": "GST REG NO : 001951645696", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Part No. KGD416", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "LOT 6, JALAN BATAI,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Serial No. AS-8B7Q7471", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "11/03/18 16:30", "label": "DATE", "source": "sroie_2019"}
+{"text": "VAT/Tax: 80.00", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "615.00", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "Serial No. LG-YHKC4170", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "TOTAL 288,585", "label": "TOTAL", "source": "cord_v2"}
+{"text": "2.12", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Qty: 5", "label": "QTY", "source": "invoice_ocr_json"}
+{"text": "GST REG NO: 000746659840", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "33,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "HP-MK8X8780", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "534.99", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "TOTAL ITEM(S) : 10", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Issue Date: 05/13/2012", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "SN LG-KZRN1712", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "S/N: PR-J3CL8140", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "LIPTON ICE TEA DEL", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "TOTAL INCLUDES GST 6%", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "NO. 343, JALAN KURAU, SUNGAI RENGIT,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "NO.3 & 5, JALAN PERMAS 11,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "COLD OCHA", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "GST NO: 001329332224", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "VAT/Tax: 1758.86", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "IN-SPARKLE TRADING SDN BHD", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "Hill PLC", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "GST REG NO : 000788250624", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Invoice No: TP-00317", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "Total Due: 9.35", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "Total Due: 1126.13", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "TOTAL SALES :", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "S/N: AP-853V8254", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "DR-EKBH9S1S", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "93.07", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "CASHIER: 465", "label": "OTHER", "source": "sroie_2019"}
+{"text": "FUN N CHEER (MALURI)", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "Issue Date: 08/26/2017", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "GST REG NO. 001813975040", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "CARREFOUR RESTAURANT", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "SN WD-LE2M9097", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "9 PCS", "label": "QTY", "source": "oneentry_computer"}
+{"text": "19.60", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "Pb1 2,681", "label": "TAX_GST", "source": "cord_v2"}
+{"text": "JLN TMN SUBANG JASA 3,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Steve Madden Bserge Boys Black Dress Leather Loafer Shoes US 4 NIB", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": ": 10/08/2017 03:26:21PM", "label": "DATE", "source": "sroie_2019"}
+{"text": "CASHIER: 11", "label": "OTHER", "source": "sroie_2019"}
+{"text": "BLUE STREAK ELECTRONICS", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "S/N: EP-RPLD3634", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Potts, Pittman and Beck", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "TOTAL 25,000", "label": "TOTAL", "source": "cord_v2"}
+{"text": "Hawkins, Harris and Fletcher", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "Issue Date: 12/23/2019", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Invoice No: TP-00123", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "10/04/2019", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "S/N: LN-QS2D9230", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Invoice No: 18975369", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "Avila-Espinoza", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "*6% GST INCLUDED", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "593.10", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "38/40/42/44mm Silicone Sport iWatch Band Strap for Apple Watch Series 6 5 4 3 SE", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "+Ice", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "RM 71.90", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "YILONG 6'x9' Handmade Silk Rug Beige Living Room Luxury Home Decor Carpet 0992", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "Total Due: 74.84", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "53200, KUALA LUMPUR,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Burns, Padilla and Daniels", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "TAX INV INV-2025-0281", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "TOTAL GST", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Quantity: 19", "label": "QTY", "source": "oneentry_computer"}
+{"text": "TOTAL INCL . GST@6%", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "36.36", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Invoice No: INV-2026-0296", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "4.50", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "35,500", "label": "PRICE", "source": "cord_v2"}
+{"text": "THE COFFEE BEAN", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": ": 04 JAN 2017 01:15PM", "label": "DATE", "source": "sroie_2019"}
+{"text": "47.200", "label": "PRICE", "source": "cord_v2"}
+{"text": "THANK YOU. PLEASE COME AGAIN !", "label": "OTHER", "source": "sroie_2019"}
+{"text": "247.00", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "VAT/Tax: 4050.78", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "Cash Rp 100.000", "label": "OTHER", "source": "cord_v2"}
+{"text": "Cox, Garcia and Briggs", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "TOTAL 11,700", "label": "TOTAL", "source": "cord_v2"}
+{"text": "6000", "label": "PRICE", "source": "cord_v2"}
+{"text": "Invoice Date: 09/28/2017", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "19 APR 2018 18:22", "label": "DATE", "source": "sroie_2019"}
+{"text": "Oct. 6, 2023", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "S/N: AS-CHEV1003", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "GST/2026/0308", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "14/01/2018 (SUN) 13:51", "label": "DATE", "source": "sroie_2019"}
+{"text": "PT17920 SEK U9, SHAH ALAM", "label": "OTHER", "source": "sroie_2019"}
+{"text": "LK-4NMX9361", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "J.Crew Collection Black & White sweater Dress sz S", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "VAT/Tax: 15.10", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "Serial No. DR-WALH3248", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "23/03/2018 9:34:40 AM", "label": "DATE", "source": "sroie_2019"}
+{"text": "Serial No. AP-TQEP4043", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Quantity: 3", "label": "QTY", "source": "oneentry_computer"}
+{"text": "10.49", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "MR. D. I. Y. (KUCHAI) SDN BHD", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "GST/TAX NO: 000988880896", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "Patton-Barrett", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "Invoice No: 23048796", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "1605-TMN SRI BINTANG", "label": "OTHER", "source": "sroie_2019"}
+{"text": "Nintendo Gameboy Color Console Clear with Box Manual CGB-001 GBC Japan Tested 63", "label": "PRODUCT", "source": "invoice_ocr_json"}
+{"text": "TOTAL 57.200", "label": "TOTAL", "source": "cord_v2"}
+{"text": "Issue Date: 11/20/2012", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Total Due: 4098.69", "label": "TOTAL", "source": "invoice_ocr_json"}
+{"text": "TAX INV INV-2026-0338", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "AS-LL3D6620", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Serial No. DL-XTQ71616", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "UROKO JAPANESE CUISINE SDN BHD", "label": "SUPPLIER", "source": "sroie_2019"}
+{"text": "TAX 10% 8,900", "label": "TAX_GST", "source": "cord_v2"}
+{"text": "Bill Ref: GST/2025/0209", "label": "INVOICE_NO", "source": "oneentry_computer"}
+{"text": "39714865", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "EBI TEMPURA", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "79.35", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "24,000", "label": "PRICE", "source": "cord_v2"}
+{"text": "SKU: AX55-V1", "label": "MODEL", "source": "oneentry_computer"}
+{"text": "12987.00", "label": "PRICE", "source": "cord_v2"}
+{"text": "GST REG. NO: 000153358336", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "TOTAL AMT PAYABLE :", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Dated 11/28/2016", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Mason PLC", "label": "SUPPLIER", "source": "invoice_ocr_json"}
+{"text": "4.09", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "TAMAN USAHAWAN KEPONG, KEPONG UTARA,", "label": "OTHER", "source": "sroie_2019"}
+{"text": "RM4.00", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "Pajak RESTO 10% 15.908", "label": "TAX_GST", "source": "cord_v2"}
+{"text": "Tax Invoice # 21133488", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "31.00", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "918.17", "label": "PRICE", "source": "invoice_ocr_json"}
+{"text": "NO 1, JALAN DUTAMAS, 50480 KL", "label": "OTHER", "source": "sroie_2019"}
+{"text": "INV # 121", "label": "INVOICE_NO", "source": "invoice_ocr_json"}
+{"text": "10.30", "label": "TOTAL", "source": "sroie_2019"}
+{"text": "SN EP-MVRX7981", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "Ori Bento", "label": "PRODUCT", "source": "cord_v2"}
+{"text": "Cash: 17,000", "label": "OTHER", "source": "cord_v2"}
+{"text": "DM-69GZ3764", "label": "SERIAL_NO", "source": "oneentry_computer"}
+{"text": "ES=GST 0.00%:", "label": "TAX_GST", "source": "sroie_2019"}
+{"text": "VAT/Tax: 6850.09", "label": "TAX_GST", "source": "invoice_ocr_json"}
+{"text": "Issue Date: 11/23/2018", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "Invoice Date: 03/21/2017", "label": "DATE", "source": "invoice_ocr_json"}
+{"text": "CASH 60.000", "label": "OTHER", "source": "cord_v2"}
+{"text": "22/04/2018 19:26", "label": "DATE", "source": "sroie_2019"}
+{"text": "Feb 23, 2022", "label": "DATE", "source": "invoice_ocr_json"}

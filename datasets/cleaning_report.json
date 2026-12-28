@@ -1,0 +1,90 @@
+{
+  "datasets": {
+    "sroie_2019": {
+      "raw_records": 626,
+      "malformed_json": 0,
+      "dates_normalized_iso": 476,
+      "dropped_exact_duplicate": 6,
+      "dropped_near_duplicate": 2,
+      "dropped_missing_required": 1,
+      "dropped_invalid_total": 1,
+      "kept_clean_records": 616
+    },
+    "cord_v2": {
+      "raw_records": 200,
+      "malformed_json": 0,
+      "dropped_exact_duplicate": 1,
+      "kept_clean_records": 199
+    },
+    "invoice_ocr_json": {
+      "raw_records": 600,
+      "malformed_json": 0,
+      "dates_normalized_iso": 462,
+      "arithmetic_valid_invoices": 486,
+      "arithmetic_mismatch_invoices": 60,
+      "dropped_missing_required": 16,
+      "dropped_no_valid_items": 8,
+      "dropped_exact_duplicate": 30,
+      "kept_clean_records": 546
+    },
+    "computer_invoices": {
+      "raw_records": 249,
+      "malformed_json": 0,
+      "dates_normalized_iso": 246,
+      "validation_passed": 175,
+      "validation_flagged": 52,
+      "flag_duplicate_serial_number": 13,
+      "flag_serial_count_mismatch": 13,
+      "flag_line_arithmetic_mismatch": 13,
+      "dropped_invalid_total": 14,
+      "flag_grand_total_mismatch": 13,
+      "dropped_exact_duplicate": 5,
+      "dropped_null_or_empty": 2,
+      "dropped_invalid_items": 1,
+      "kept_clean_records": 227,
+      "total_line_items_csv": 596
+    }
+  },
+  "ml_benchmarks": {
+    "token_classification": {
+      "total_samples": 5979,
+      "train_samples": 4185,
+      "val_samples": 901,
+      "test_samples": 893,
+      "num_classes": 11,
+      "label_distribution": {
+        "DATE": 650,
+        "INVOICE_NO": 572,
+        "MODEL": 112,
+        "OTHER": 650,
+        "PRICE": 650,
+        "PRODUCT": 650,
+        "QTY": 220,
+        "SERIAL_NO": 650,
+        "SUPPLIER": 525,
+        "TAX_GST": 650,
+        "TOTAL": 650
+      },
+      "source_distribution": {
+        "cord_v2": 895,
+        "invoice_ocr_json": 1916,
+        "oneentry_computer": 1251,
+        "sroie_2019": 1917
+      }
+    },
+    "schema_matching": {
+      "total_pairs": 285,
+      "num_target_fields": 14
+    },
+    "ocr_post_correction": {
+      "total_pairs": 380,
+      "by_field_type": {
+        "amount": 80,
+        "date": 80,
+        "gstin": 60,
+        "invoice_no": 80,
+        "serial_no": 80
+      }
+    }
+  }
+}

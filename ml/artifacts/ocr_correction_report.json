@@ -1,0 +1,132 @@
+{
+  "benchmark_samples": 380,
+  "overall": {
+    "raw_exact_match": 0.0079,
+    "corrected_exact_match": 0.9974,
+    "exact_match_gain": 0.9895,
+    "raw_cer": 0.5412,
+    "corrected_cer": 0.0005,
+    "cer_reduction_pct": 99.91
+  },
+  "by_field_type": {
+    "amount": {
+      "count": 80,
+      "raw_exact_match": 0.0,
+      "corrected_exact_match": 1.0,
+      "exact_match_gain": 1.0,
+      "raw_cer": 1.09,
+      "corrected_cer": 0.0,
+      "cer_reduction_pct": 100.0
+    },
+    "date": {
+      "count": 80,
+      "raw_exact_match": 0.0,
+      "corrected_exact_match": 1.0,
+      "exact_match_gain": 1.0,
+      "raw_cer": 0.8387,
+      "corrected_cer": 0.0,
+      "cer_reduction_pct": 100.0
+    },
+    "gstin": {
+      "count": 60,
+      "raw_exact_match": 0.05,
+      "corrected_exact_match": 1.0,
+      "exact_match_gain": 0.95,
+      "raw_cer": 0.1522,
+      "corrected_cer": 0.0,
+      "cer_reduction_pct": 100.0
+    },
+    "invoice_no": {
+      "count": 80,
+      "raw_exact_match": 0.0,
+      "corrected_exact_match": 1.0,
+      "exact_match_gain": 1.0,
+      "raw_cer": 0.2835,
+      "corrected_cer": 0.0,
+      "cer_reduction_pct": 100.0
+    },
+    "serial_no": {
+      "count": 80,
+      "raw_exact_match": 0.0,
+      "corrected_exact_match": 0.9875,
+      "exact_match_gain": 0.9875,
+      "raw_cer": 0.2443,
+      "corrected_cer": 0.0023,
+      "cer_reduction_pct": 99.06
+    }
+  },
+  "sample_corrections": [
+    {
+      "field_type": "serial_no",
+      "raw": "AS-WV0Z7B73",
+      "corrected": "AS-WV0Z7873",
+      "gt": "AS-WV0Z7873"
+    },
+    {
+      "field_type": "serial_no",
+      "raw": "AS - HW3A3G|S",
+      "corrected": "AS-HW3A3615",
+      "gt": "AS-HW3A3615"
+    },
+    {
+      "field_type": "serial_no",
+      "raw": "LM-F8MDZSB4",
+      "corrected": "LM-F8MD2584",
+      "gt": "LM-F8MD2584"
+    },
+    {
+      "field_type": "serial_no",
+      "raw": "LM_NMJB8SZ7",
+      "corrected": "LM-NMJB8527",
+      "gt": "LM-NMJB8527"
+    },
+    {
+      "field_type": "serial_no",
+      "raw": "HP_KCHDSSS4",
+      "corrected": "HP-KCHD5554",
+      "gt": "HP-KCHD5554"
+    },
+    {
+      "field_type": "serial_no",
+      "raw": "HP_R4FNS374",
+      "corrected": "HP-R4FN5374",
+      "gt": "HP-R4FN5374"
+    },
+    {
+      "field_type": "serial_no",
+      "raw": "HPZZCX97S|",
+      "corrected": "HP-ZZCX9751",
+      "gt": "HP-ZZCX9751"
+    },
+    {
+      "field_type": "serial_no",
+      "raw": "LM - BLKHG1S5",
+      "corrected": "LM-BLKH6155",
+      "gt": "LM-BLKH6155"
+    },
+    {
+      "field_type": "serial_no",
+      "raw": "RM-6XEE983O",
+      "corrected": "RM-6XEE9830",
+      "gt": "RM-6XEE9830"
+    },
+    {
+      "field_type": "serial_no",
+      "raw": "RMJV6P4S93",
+      "corrected": "RM-JV6P4593",
+      "gt": "RM-JV6P4593"
+    },
+    {
+      "field_type": "serial_no",
+      "raw": "RM_9ES1Z79G",
+      "corrected": "RM-9ES12796",
+      "gt": "RM-9ES12796"
+    },
+    {
+      "field_type": "serial_no",
+      "raw": "AS_CQBH9Z79",
+      "corrected": "AS-CQBH9279",
+      "gt": "AS-CQBH9279"
+    }
+  ]
+}

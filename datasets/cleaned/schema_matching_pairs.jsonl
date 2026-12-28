@@ -1,0 +1,285 @@
+{"source_header": "Invoice No", "target_field": "invoice_no"}
+{"source_header": "Invoice No.", "target_field": "invoice_no"}
+{"source_header": "Inv #", "target_field": "invoice_no"}
+{"source_header": "Inv No", "target_field": "invoice_no"}
+{"source_header": "Bill No", "target_field": "invoice_no"}
+{"source_header": "Bill Number", "target_field": "invoice_no"}
+{"source_header": "Tax Invoice No", "target_field": "invoice_no"}
+{"source_header": "Document Number", "target_field": "invoice_no"}
+{"source_header": "Ref No", "target_field": "invoice_no"}
+{"source_header": "Reference #", "target_field": "invoice_no"}
+{"source_header": "Invoice ID", "target_field": "invoice_no"}
+{"source_header": "Voucher No", "target_field": "invoice_no"}
+{"source_header": "Receipt No", "target_field": "invoice_no"}
+{"source_header": "Receipt #", "target_field": "invoice_no"}
+{"source_header": "Memo No", "target_field": "invoice_no"}
+{"source_header": "Tax Inv #", "target_field": "invoice_no"}
+{"source_header": "Inv. Ref", "target_field": "invoice_no"}
+{"source_header": "Billing Ref", "target_field": "invoice_no"}
+{"source_header": "Sales Inv No", "target_field": "invoice_no"}
+{"source_header": "inv_number", "target_field": "invoice_no"}
+{"source_header": "invoice_number", "target_field": "invoice_no"}
+{"source_header": "Doc No.", "target_field": "invoice_no"}
+{"source_header": "INVOICE #", "target_field": "invoice_no"}
+{"source_header": "SI No.", "target_field": "invoice_no"}
+{"source_header": "Invoice Code", "target_field": "invoice_no"}
+{"source_header": "Order/Bill No", "target_field": "invoice_no"}
+{"source_header": "Invoice Date", "target_field": "invoice_date"}
+{"source_header": "Inv Date", "target_field": "invoice_date"}
+{"source_header": "Bill Date", "target_field": "invoice_date"}
+{"source_header": "Date of Issue", "target_field": "invoice_date"}
+{"source_header": "Issue Date", "target_field": "invoice_date"}
+{"source_header": "Dated", "target_field": "invoice_date"}
+{"source_header": "Transaction Date", "target_field": "invoice_date"}
+{"source_header": "Doc Date", "target_field": "invoice_date"}
+{"source_header": "Posting Date", "target_field": "invoice_date"}
+{"source_header": "Order Date", "target_field": "invoice_date"}
+{"source_header": "Purchase Date", "target_field": "invoice_date"}
+{"source_header": "Sale Date", "target_field": "invoice_date"}
+{"source_header": "Date Issued", "target_field": "invoice_date"}
+{"source_header": "date_of_issue", "target_field": "invoice_date"}
+{"source_header": "txn_date", "target_field": "invoice_date"}
+{"source_header": "Receipt Date", "target_field": "invoice_date"}
+{"source_header": "Billing Date", "target_field": "invoice_date"}
+{"source_header": "Date/Time", "target_field": "invoice_date"}
+{"source_header": "Inv. Dt.", "target_field": "invoice_date"}
+{"source_header": "Dt.", "target_field": "invoice_date"}
+{"source_header": "Bill Dt", "target_field": "invoice_date"}
+{"source_header": "Supplier", "target_field": "supplier_name"}
+{"source_header": "Supplier Name", "target_field": "supplier_name"}
+{"source_header": "Vendor", "target_field": "supplier_name"}
+{"source_header": "Vendor Name", "target_field": "supplier_name"}
+{"source_header": "Seller", "target_field": "supplier_name"}
+{"source_header": "Seller Name", "target_field": "supplier_name"}
+{"source_header": "From", "target_field": "supplier_name"}
+{"source_header": "Merchant", "target_field": "supplier_name"}
+{"source_header": "Sold By", "target_field": "supplier_name"}
+{"source_header": "Billed By", "target_field": "supplier_name"}
+{"source_header": "Company Name", "target_field": "supplier_name"}
+{"source_header": "Dealer Name", "target_field": "supplier_name"}
+{"source_header": "Distributor", "target_field": "supplier_name"}
+{"source_header": "Payee", "target_field": "supplier_name"}
+{"source_header": "Issuer", "target_field": "supplier_name"}
+{"source_header": "Business Name", "target_field": "supplier_name"}
+{"source_header": "Store Name", "target_field": "supplier_name"}
+{"source_header": "Shop Name", "target_field": "supplier_name"}
+{"source_header": "vendor_name", "target_field": "supplier_name"}
+{"source_header": "supplier_org", "target_field": "supplier_name"}
+{"source_header": "Party Name", "target_field": "supplier_name"}
+{"source_header": "Issued By", "target_field": "supplier_name"}
+{"source_header": "Sup. Name", "target_field": "supplier_name"}
+{"source_header": "GSTIN", "target_field": "supplier_gstin"}
+{"source_header": "GST No", "target_field": "supplier_gstin"}
+{"source_header": "GST Number", "target_field": "supplier_gstin"}
+{"source_header": "GSTIN/UIN", "target_field": "supplier_gstin"}
+{"source_header": "Tax ID", "target_field": "supplier_gstin"}
+{"source_header": "VAT ID", "target_field": "supplier_gstin"}
+{"source_header": "VAT No", "target_field": "supplier_gstin"}
+{"source_header": "TRN", "target_field": "supplier_gstin"}
+{"source_header": "TIN", "target_field": "supplier_gstin"}
+{"source_header": "PAN/GST", "target_field": "supplier_gstin"}
+{"source_header": "Tax Registration No", "target_field": "supplier_gstin"}
+{"source_header": "Supplier GST", "target_field": "supplier_gstin"}
+{"source_header": "Vendor Tax ID", "target_field": "supplier_gstin"}
+{"source_header": "GST Reg No", "target_field": "supplier_gstin"}
+{"source_header": "tax_id", "target_field": "supplier_gstin"}
+{"source_header": "gst_number", "target_field": "supplier_gstin"}
+{"source_header": "Seller GSTIN", "target_field": "supplier_gstin"}
+{"source_header": "Company Tax No", "target_field": "supplier_gstin"}
+{"source_header": "Item", "target_field": "product_name"}
+{"source_header": "Item Description", "target_field": "product_name"}
+{"source_header": "Description", "target_field": "product_name"}
+{"source_header": "Product", "target_field": "product_name"}
+{"source_header": "Product Name", "target_field": "product_name"}
+{"source_header": "Particulars", "target_field": "product_name"}
+{"source_header": "Goods Description", "target_field": "product_name"}
+{"source_header": "Description of Goods", "target_field": "product_name"}
+{"source_header": "SKU Description", "target_field": "product_name"}
+{"source_header": "Article", "target_field": "product_name"}
+{"source_header": "Line Item", "target_field": "product_name"}
+{"source_header": "Item Name", "target_field": "product_name"}
+{"source_header": "Service Description", "target_field": "product_name"}
+{"source_header": "Commodity", "target_field": "product_name"}
+{"source_header": "Product Details", "target_field": "product_name"}
+{"source_header": "Item/Service", "target_field": "product_name"}
+{"source_header": "Material", "target_field": "product_name"}
+{"source_header": "Desc.", "target_field": "product_name"}
+{"source_header": "Particular", "target_field": "product_name"}
+{"source_header": "product_title", "target_field": "product_name"}
+{"source_header": "Goods/Services", "target_field": "product_name"}
+{"source_header": "Merchandise", "target_field": "product_name"}
+{"source_header": "Name of Item", "target_field": "product_name"}
+{"source_header": "Model", "target_field": "model_code"}
+{"source_header": "Model No", "target_field": "model_code"}
+{"source_header": "Model Code", "target_field": "model_code"}
+{"source_header": "SKU", "target_field": "model_code"}
+{"source_header": "Part No", "target_field": "model_code"}
+{"source_header": "Part Number", "target_field": "model_code"}
+{"source_header": "MPN", "target_field": "model_code"}
+{"source_header": "P/N", "target_field": "model_code"}
+{"source_header": "Catalog No", "target_field": "model_code"}
+{"source_header": "Item Code", "target_field": "model_code"}
+{"source_header": "Product Code", "target_field": "model_code"}
+{"source_header": "HSN/SKU", "target_field": "model_code"}
+{"source_header": "Style No", "target_field": "model_code"}
+{"source_header": "M/N", "target_field": "model_code"}
+{"source_header": "Code", "target_field": "model_code"}
+{"source_header": "Art. No.", "target_field": "model_code"}
+{"source_header": "Part#", "target_field": "model_code"}
+{"source_header": "Model/Part", "target_field": "model_code"}
+{"source_header": "sku_code", "target_field": "model_code"}
+{"source_header": "product_sku", "target_field": "model_code"}
+{"source_header": "Qty", "target_field": "qty"}
+{"source_header": "Quantity", "target_field": "qty"}
+{"source_header": "Units", "target_field": "qty"}
+{"source_header": "Nos", "target_field": "qty"}
+{"source_header": "Pcs", "target_field": "qty"}
+{"source_header": "Count", "target_field": "qty"}
+{"source_header": "Count/Qty", "target_field": "qty"}
+{"source_header": "Item Qty", "target_field": "qty"}
+{"source_header": "Qty Ordered", "target_field": "qty"}
+{"source_header": "Qty Billed", "target_field": "qty"}
+{"source_header": "Qnty", "target_field": "qty"}
+{"source_header": "Amt Qty", "target_field": "qty"}
+{"source_header": "num_units", "target_field": "qty"}
+{"source_header": "Unit Count", "target_field": "qty"}
+{"source_header": "Qty.", "target_field": "qty"}
+{"source_header": "Qty (Nos)", "target_field": "qty"}
+{"source_header": "Ordered Qty", "target_field": "qty"}
+{"source_header": "Rate", "target_field": "unit_price"}
+{"source_header": "Unit Price", "target_field": "unit_price"}
+{"source_header": "Price", "target_field": "unit_price"}
+{"source_header": "Net Price", "target_field": "unit_price"}
+{"source_header": "Unit Cost", "target_field": "unit_price"}
+{"source_header": "MRP", "target_field": "unit_price"}
+{"source_header": "Rate/Unit", "target_field": "unit_price"}
+{"source_header": "Price Each", "target_field": "unit_price"}
+{"source_header": "Cost/Unit", "target_field": "unit_price"}
+{"source_header": "Base Price", "target_field": "unit_price"}
+{"source_header": "Selling Price", "target_field": "unit_price"}
+{"source_header": "Item Price", "target_field": "unit_price"}
+{"source_header": "net_price", "target_field": "unit_price"}
+{"source_header": "unit_rate", "target_field": "unit_price"}
+{"source_header": "Price (Excl. Tax)", "target_field": "unit_price"}
+{"source_header": "Rate (INR)", "target_field": "unit_price"}
+{"source_header": "Per Unit", "target_field": "unit_price"}
+{"source_header": "U.Price", "target_field": "unit_price"}
+{"source_header": "Each Price", "target_field": "unit_price"}
+{"source_header": "List Price", "target_field": "unit_price"}
+{"source_header": "Std Price", "target_field": "unit_price"}
+{"source_header": "Rate per Pc", "target_field": "unit_price"}
+{"source_header": "Serial No", "target_field": "serial_no"}
+{"source_header": "Serial Number", "target_field": "serial_no"}
+{"source_header": "S/N", "target_field": "serial_no"}
+{"source_header": "SN", "target_field": "serial_no"}
+{"source_header": "Sr No", "target_field": "serial_no"}
+{"source_header": "IMEI / Serial", "target_field": "serial_no"}
+{"source_header": "Service Tag", "target_field": "serial_no"}
+{"source_header": "Asset Tag", "target_field": "serial_no"}
+{"source_header": "Device Serial", "target_field": "serial_no"}
+{"source_header": "Hardware S/N", "target_field": "serial_no"}
+{"source_header": "Sl. No. (S/N)", "target_field": "serial_no"}
+{"source_header": "Product Serial", "target_field": "serial_no"}
+{"source_header": "Serial #", "target_field": "serial_no"}
+{"source_header": "Serials", "target_field": "serial_no"}
+{"source_header": "serial_numbers", "target_field": "serial_no"}
+{"source_header": "Batch/Serial", "target_field": "serial_no"}
+{"source_header": "Machine S/N", "target_field": "serial_no"}
+{"source_header": "Warranty S/N", "target_field": "serial_no"}
+{"source_header": "S.N.", "target_field": "serial_no"}
+{"source_header": "Serial Code", "target_field": "serial_no"}
+{"source_header": "Unit Serial", "target_field": "serial_no"}
+{"source_header": "Amount", "target_field": "line_total"}
+{"source_header": "Line Total", "target_field": "line_total"}
+{"source_header": "Net Worth", "target_field": "line_total"}
+{"source_header": "Total Price", "target_field": "line_total"}
+{"source_header": "Ext Price", "target_field": "line_total"}
+{"source_header": "Extended Price", "target_field": "line_total"}
+{"source_header": "Value", "target_field": "line_total"}
+{"source_header": "Line Amount", "target_field": "line_total"}
+{"source_header": "Item Total", "target_field": "line_total"}
+{"source_header": "Net Amount", "target_field": "line_total"}
+{"source_header": "Taxable Value", "target_field": "line_total"}
+{"source_header": "net_worth", "target_field": "line_total"}
+{"source_header": "line_amt", "target_field": "line_total"}
+{"source_header": "Total (Line)", "target_field": "line_total"}
+{"source_header": "Gross Line Total", "target_field": "line_total"}
+{"source_header": "Amt.", "target_field": "line_total"}
+{"source_header": "Amount (INR)", "target_field": "line_total"}
+{"source_header": "Line Value", "target_field": "line_total"}
+{"source_header": "Row Total", "target_field": "line_total"}
+{"source_header": "Ext. Amt", "target_field": "line_total"}
+{"source_header": "Charge Amount", "target_field": "line_total"}
+{"source_header": "Tax", "target_field": "tax_gst"}
+{"source_header": "GST", "target_field": "tax_gst"}
+{"source_header": "VAT", "target_field": "tax_gst"}
+{"source_header": "CGST/SGST", "target_field": "tax_gst"}
+{"source_header": "IGST", "target_field": "tax_gst"}
+{"source_header": "GST Amount", "target_field": "tax_gst"}
+{"source_header": "Tax Amount", "target_field": "tax_gst"}
+{"source_header": "VAT Amount", "target_field": "tax_gst"}
+{"source_header": "Sales Tax", "target_field": "tax_gst"}
+{"source_header": "GST (18%)", "target_field": "tax_gst"}
+{"source_header": "Tax Total", "target_field": "tax_gst"}
+{"source_header": "Output GST", "target_field": "tax_gst"}
+{"source_header": "vat_amount", "target_field": "tax_gst"}
+{"source_header": "tax_total", "target_field": "tax_gst"}
+{"source_header": "Total Tax", "target_field": "tax_gst"}
+{"source_header": "GST/VAT", "target_field": "tax_gst"}
+{"source_header": "Tax Payable", "target_field": "tax_gst"}
+{"source_header": "SST", "target_field": "tax_gst"}
+{"source_header": "VAT %", "target_field": "tax_gst"}
+{"source_header": "GST Amt", "target_field": "tax_gst"}
+{"source_header": "Total GST", "target_field": "tax_gst"}
+{"source_header": "Tax Value", "target_field": "tax_gst"}
+{"source_header": "Total", "target_field": "grand_total"}
+{"source_header": "Grand Total", "target_field": "grand_total"}
+{"source_header": "Total Due", "target_field": "grand_total"}
+{"source_header": "Amount Due", "target_field": "grand_total"}
+{"source_header": "Net Payable", "target_field": "grand_total"}
+{"source_header": "Balance Due", "target_field": "grand_total"}
+{"source_header": "Final Total", "target_field": "grand_total"}
+{"source_header": "Invoice Total", "target_field": "grand_total"}
+{"source_header": "Total Payable", "target_field": "grand_total"}
+{"source_header": "Gross Worth", "target_field": "grand_total"}
+{"source_header": "Bill Total", "target_field": "grand_total"}
+{"source_header": "grand_total", "target_field": "grand_total"}
+{"source_header": "total_due", "target_field": "grand_total"}
+{"source_header": "gross_worth", "target_field": "grand_total"}
+{"source_header": "Total Amount", "target_field": "grand_total"}
+{"source_header": "Payable Amt", "target_field": "grand_total"}
+{"source_header": "Amt Payable", "target_field": "grand_total"}
+{"source_header": "Amount to Pay", "target_field": "grand_total"}
+{"source_header": "Final Amt", "target_field": "grand_total"}
+{"source_header": "Invoice Amt", "target_field": "grand_total"}
+{"source_header": "Total (Incl. Tax)", "target_field": "grand_total"}
+{"source_header": "Warranty", "target_field": "warranty_months"}
+{"source_header": "Warranty Period", "target_field": "warranty_months"}
+{"source_header": "Warranty (Months)", "target_field": "warranty_months"}
+{"source_header": "Warr.", "target_field": "warranty_months"}
+{"source_header": "Guarantee", "target_field": "warranty_months"}
+{"source_header": "Coverage", "target_field": "warranty_months"}
+{"source_header": "Warranty Term", "target_field": "warranty_months"}
+{"source_header": "Support Period", "target_field": "warranty_months"}
+{"source_header": "warranty_months", "target_field": "warranty_months"}
+{"source_header": "Wty Months", "target_field": "warranty_months"}
+{"source_header": "Service Warranty", "target_field": "warranty_months"}
+{"source_header": "Mfr Warranty", "target_field": "warranty_months"}
+{"source_header": "Warranty Duration", "target_field": "warranty_months"}
+{"source_header": "Guarantee Period", "target_field": "warranty_months"}
+{"source_header": "Bill To", "target_field": "buyer_name"}
+{"source_header": "Buyer", "target_field": "buyer_name"}
+{"source_header": "Customer", "target_field": "buyer_name"}
+{"source_header": "Customer Name", "target_field": "buyer_name"}
+{"source_header": "Client", "target_field": "buyer_name"}
+{"source_header": "Client Name", "target_field": "buyer_name"}
+{"source_header": "Sold To", "target_field": "buyer_name"}
+{"source_header": "Consignee", "target_field": "buyer_name"}
+{"source_header": "Recipient", "target_field": "buyer_name"}
+{"source_header": "Ship To Name", "target_field": "buyer_name"}
+{"source_header": "Account Name", "target_field": "buyer_name"}
+{"source_header": "buyer_name", "target_field": "buyer_name"}
+{"source_header": "client_name", "target_field": "buyer_name"}
+{"source_header": "Purchaser", "target_field": "buyer_name"}
+{"source_header": "Billed To", "target_field": "buyer_name"}
+{"source_header": "Customer Org", "target_field": "buyer_name"}

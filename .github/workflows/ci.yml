@@ -1,0 +1,67 @@
+name: OneEntry CI/CD Pipeline
+
+on:
+  push:
+    branches: [main, develop, "phase-*"]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint-test-build:
+    name: Phase Gate — Lint, Test & Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run ESLint
+        run: npm run lint
+
+      - name: Run Vitest unit & workflow tests
+        run: npm test
+
+      - name: Build production Vite bundle
+        run: npm run build
+
+      - name: Upload dist build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: oneentry-dist
+          path: dist/
+          retention-days: 7
+
+  ml-and-dataset-check:
+    name: Dataset & ML Pipeline Validation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate cleaned datasets and evaluation artifacts
+        run: |
+          python3 -c "
+          import json, os
+          for p in ['datasets/cleaning_report.json', 'ml/artifacts/evaluation_report.json']:
+              if os.path.exists(p):
+                  data = json.load(open(p))
+                  print('Verified:', p, list(data.keys()))
+              else:
+                  print('Pending artifact:', p)
+          "
