@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-200: #bfdbfe;
+  --color-brand-500: #2563eb;
+  --color-brand-600: #1d4ed8;
+  --color-brand-700: #1e40af;
+  --color-brand-800: #1e3a8a;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color-scheme: light;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100svh;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  /* Accessible high-contrast focus indicator */
+  :focus-visible {
+    outline: 2.5px solid #1d4ed8;
+    outline-offset: 2px;
+  }
+
+  /* Form controls inherit readable size (>=16px avoids iOS zoom) */
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+    font-size: max(0.9375rem, 1em);
+  }
+}
+
+/* Native accessible checkbox/radio accent */
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: #1d4ed8;
+}
+
+/* Visually hidden helper keeping content in the accessibility tree */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Accessible styled <progress> element per Modern Web Guidance */
+progress.oe-progress {
+  appearance: none;
+  border: 0 solid;
+  border-radius: 9999px;
+  overflow: clip;
+  background-color: #e2e8f0;
+  inline-size: 100%;
+  block-size: 0.625rem;
+  container-type: inline-size;
+  --progress-bar-fill: #1d4ed8;
+  --progress-bar-indeterminate-size: 30%;
+  --progress-bar-indeterminate-duration: 1.5s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  progress.oe-progress {
+    --progress-bar-indeterminate-duration: 8s;
+  }
+}
+
+progress.oe-progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+progress.oe-progress::-webkit-progress-value {
+  background: var(--progress-bar-fill);
+  border-radius: 9999px;
+  transition: inline-size 0.25s ease;
+}
+
+progress.oe-progress::-moz-progress-bar {
+  background: var(--progress-bar-fill);
+  border-radius: 9999px;
+  transition: inline-size 0.25s ease;
+}
+
+progress.oe-progress:indeterminate::-webkit-progress-value {
+  animation: oe-indeterminate var(--progress-bar-indeterminate-duration) infinite linear;
+}
+
+progress.oe-progress:indeterminate::-moz-progress-bar {
+  animation: oe-indeterminate var(--progress-bar-indeterminate-duration) infinite linear;
+}
+
+@keyframes oe-indeterminate {
+  from,
+  to {
+    inline-size: var(--progress-bar-indeterminate-size);
+    margin-right: auto;
+  }
+  from {
+    translate: -100%;
+  }
+  to {
+    translate: 100cqi;
+  }
+}
+
+/* Native <dialog> scroll containment */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background-color: rgb(15 23 42 / 0.45);
+  backdrop-filter: blur(2px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Responsive verification table with container queries */
+.oe-table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+}
+
+.oe-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.oe-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+}
+
+@container (width < 720px) {
+  .oe-table-responsive,
+  .oe-table-responsive thead,
+  .oe-table-responsive tbody,
+  .oe-table-responsive tr,
+  .oe-table-responsive th,
+  .oe-table-responsive td {
+    display: block;
+  }
+
+  .oe-table-responsive thead {
+    display: none;
+  }
+
+  .oe-table-responsive tbody tr {
+    margin-block-end: 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.75rem;
+    background: #ffffff;
+    padding: 0.5rem;
+  }
+
+  .oe-table-responsive td {
+    border: none !important;
+    padding: 0.4rem 0.5rem !important;
+  }
+
+  .oe-table-responsive td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+    margin-block-end: 0.2rem;
+  }
+}
+
+/* User-invalid accessible error cues */
+:is(:user-invalid, .user-invalid-fallback) {
+  border-color: #dc2626;
+}
+
+/* Subtle step transition */
+@keyframes oe-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.oe-animate-in {
+  animation: oe-fade-up 0.22s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .oe-animate-in {
+    animation: none;
+  }
+}
+
+/* Tabular numbers for invoice prices & metrics */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

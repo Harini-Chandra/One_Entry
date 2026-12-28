@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Python / ML caches
+__pycache__/
+*.py[cod]
+.venv/
+ml/tmp/
+ml/checkpoints/
+*.pt
+*.safetensors
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+
+# Secrets & local env
+.env
+.env.*
+*.pem
+*.key
+.firebase/
+.vercel/
